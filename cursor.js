@@ -72,7 +72,7 @@
   let squash = 1, squashV = 0;
   let hoverScale = 1, hoverTarget = 1;
 
-  const interactive = '.tile, a, button, [role="slider"], .clip, .item, .ve-playhead, .ve-lane, .road-wrap, .track.physics .design, .ve-preview';
+  const interactive = '.tile, a, button, [role="slider"], .clip, .item, .ve-playhead, .ve-lane, .track.physics .design, .ve-preview, .gift-fab, .scratch-cv';
 
   addEventListener('pointermove', (e) => {
     if (e.pointerType !== 'mouse') return;

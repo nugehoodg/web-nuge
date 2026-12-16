@@ -18,10 +18,9 @@
   mark([document.querySelector('.hero-title h1'), document.querySelector('.hero-title p')], 'up', 3, 2);
   // the divider between the first two screens draws from the left
   mark([document.querySelector('.divider')], 'line');
-  // Graphic Design: title, print link, tiles one after another, the road draws, controls fade
+  // Projects: title, print link, tiles one after another, controls fade
   mark([document.querySelector('#graphic .section-title'), document.getElementById('pdfBtn')], 'up', 0, 2);
   mark($$('#track .tile').sort((a, b) => a.getBoundingClientRect().left - b.getBoundingClientRect().left), 'tile', 2);
-  mark([document.getElementById('roadWrap')], 'draw', 4);
   mark([document.querySelector('.gd-bottom')], 'fade', 8);
   // Video Editing: header, preview settles, clips step in along the timeline
   mark([document.querySelector('.ve-header h2'), document.querySelector('.ve-project')], 'up', 0, 2);
