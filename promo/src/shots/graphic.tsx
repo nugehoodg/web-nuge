@@ -25,7 +25,14 @@ const GIF_SEC: Record<string, number> = {
 };
 const fill: React.CSSProperties = { width: '100%', height: '100%', objectFit: 'cover', display: 'block' };
 /** Any project medium (still, GIF or video) filling its box, deterministic in every render. */
+/** Inside a frozen scene, looping video/GIF tiles render black (final review v2 #1): use stills there. */
+export const StillMedia = React.createContext(false);
 export const Media: React.FC<{ src: string }> = ({ src }) => {
+  const still = React.useContext(StillMedia);
+  if (still && (src.endsWith('.gif') || src.endsWith('.webm'))) {
+    const name = src.split('/').pop()!.replace(/\.(gif|webm)$/, '');
+    return <Img src={staticFile(`stills/${name}.jpg`)} style={fill} />;
+  }
   if (src.endsWith('.gif')) {
     const name = src.split('/').pop()!.replace('.gif', '');
     return (
@@ -83,18 +90,20 @@ export const Road: React.FC<{ carX: number; A: number; t: number; reveal?: numbe
 };
 
 /** Title, Destroy/Arrange toggle and the "0n / 04" counter (0x layer: never moves with the drive). */
-export const GraphicChrome: React.FC<{ destroyed?: boolean; counter?: number; counterAlpha?: number }> = ({ destroyed = false, counter = 2, counterAlpha = 1 }) => (
+export const GraphicChrome: React.FC<{ destroyed?: boolean; counter?: number; counterAlpha?: number; pdfAlpha?: number; titleAlpha?: number; bottomAlpha?: number }> = ({ destroyed = false, counter = 2, counterAlpha = 1, pdfAlpha = 1, titleAlpha = 1, bottomAlpha = 1 }) => (
   <>
-    <Img src={staticFile('textures/graphic-title.png')} style={{ position: 'absolute', left: G.title.x, top: G.title.y, width: G.title.w, height: G.title.h }} />
+    <Img src={staticFile('textures/graphic-title.png')} style={{ position: 'absolute', left: G.title.x, top: G.title.y, width: G.title.w, height: G.title.h, opacity: titleAlpha }} />
+    <Img src={staticFile('textures/graphic-pdf.png')} style={{ position: 'absolute', left: G.pdf.x, top: G.pdf.y, width: G.pdf.w, height: G.pdf.h, opacity: pdfAlpha }} />
     <Img src={staticFile(destroyed ? 'textures/graphic-bottom-destroyed.png' : 'textures/graphic-bottom.png')}
-      style={{ position: 'absolute', left: G.bottom.x, top: G.bottom.y, width: G.bottom.w, height: G.bottom.h }} />
-    <Counter n={counter} alpha={counterAlpha} />
+      style={{ position: 'absolute', left: G.bottom.x, top: G.bottom.y, width: G.bottom.w, height: G.bottom.h, opacity: bottomAlpha }} />
+    {/* v2: the site's Print PDF link owns the top-right corner, so the counter sits to its left */}
+    <Counter n={counter} alpha={counterAlpha} right={1920 - G.pdf.x + 28} />
   </>
 );
 
-export const Counter: React.FC<{ n: number; alpha?: number; dark?: boolean }> = ({ n, alpha = 1, dark = false }) => (
+export const Counter: React.FC<{ n: number; alpha?: number; dark?: boolean; right?: number }> = ({ n, alpha = 1, dark = false, right = 60 }) => (
   <div style={{
-    position: 'absolute', top: 48, right: 60, padding: '6px 16px 10px', borderRadius: 3, opacity: alpha,
+    position: 'absolute', top: 48, right, padding: '6px 16px 10px', borderRadius: 3, opacity: alpha,
     background: dark ? 'transparent' : '#fff', color: dark ? '#fff' : '#0a0a0a',
     fontFamily: DISPLAY, fontWeight: 200, fontSize: 44, letterSpacing: '-0.02em', zIndex: 5,
   }}>

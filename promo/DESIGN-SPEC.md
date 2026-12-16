@@ -95,3 +95,60 @@ pile thud; tape-scrub ticks; push swell; cardboard rustle; rubber-stamp thunk. F
   by cross-correlation) is subtracted from SFX start times only.
 - Media proxies (promo only, site untouched): videos and animated GIFs as H.264 loops, stills
   downscaled to ≤1200 px, for deterministic, memory-safe renders.
+
+---
+
+# v2 update (approved 2026-12-02, co-creation update)
+
+The site changed after v1: the Graphic Design screen is a bento grid of 14 projects (portfolio.json)
+that open into a project view, with a brand-guideline "Print PDF" export. Brief, visual direction
+(Hands-on), tokens and music are unchanged. Approved: the shot plan below and the ~44 s storyboard.
+
+## v2 shot map additions (validated in gallery/api/library.json)
+
+| Part | Card · style-key |
+|---|---|
+| Bento arriving | `wall-reveal-moves · bento-light-up` (re-skinned: white page, ink line traces each tile) |
+| Open a project (Creatist) | `type-and-filter` (click-through part only, no typing) |
+| PDF guide | `card-stack` (real A4 pages of the guide stack, fan out, cover pulled out) |
+
+Kept: carousel-3d, line-carry-transition, multiplane (now over bento tiles), bullet-time-freeze-orbit
+(tiles fall), timeline-travel, contact-shadow-lift, misregistration-hit + blur-slide, invisible-cut.
+Not shown: idle car, scroll reveals, back-to-top (visitor aids, no shot of their own).
+
+## v2 beat window
+
+House Vibez beat 96 → 185 (55.15 s → about 98.9 s in the mp3), ≈ 43.8 s of picture.
+Full-frame impacts: b148 Destroy landing, b178 stamp (strongest hit in the window), 30 beats apart.
+
+## v2 storyboard (approved)
+
+| # | Beats | Shot | Action |
+|---|---|---|---|
+| 1 | b96–106 | carousel-3d | as v1 |
+| 2 | b106–112 | line-carry | as v1, lands on the drop |
+| 3 | b112–118 | bento-light-up | ink line traces each tile L→R, image brightens and lifts; Print PDF fades in last |
+| 4 | b118–128 | type-and-filter | hand taps Creatist b119, grid converges, push into project view, hold ≈2 s |
+| 5 | b128–129 | invisible-cut | back to the grid |
+| 6 | b129–137 | multiplane | hand grabs the car, tiles glide past; hops b132, b136 |
+| 7 | b137–151 | bullet-time | tap Destroy b140, freeze b142, resume b147, land b148 (impact 1), rest |
+| 8 | b151–159 | card-stack | tap Print PDF b152, real guide pages stack, fan b156, cover out b157, hold |
+| 9 | b159–160 | invisible-cut | |
+| 10 | b160–167 | timeline-travel | clips b161/162/163, push b164, hold |
+| 11 | b167–168 | invisible-cut | |
+| 12 | b168–177 | contact-shadow-lift | pokes b168 camera, b170 controller, b172 photo (About Me), hold |
+| 13 | b177–185 | misregistration + blur-slide | stamp b178 (impact 2), URL b180, rule + name b181, hold, music fades |
+
+### v2 recorded adaptations (after the v2 independent review)
+- Destroy: dolly 120 px (card 160) with rotateY 34° (card 52°), so the full-width page stays in frame.
+  Landed pieces lie on their long side directly on the road (no upward stacking), keeping the title
+  and the Print PDF corner clear.
+- Car drive: 80f drive to ≈1200 px so the hero lift (+8f, 22f) plays inside the 118f shot.
+- Bento light-up: 8f stagger (card: 8–10f for more cells), cells fade in over a short hold; the push
+  starts after the last tile is lit and is completed by shot 4.
+- Open project: FlashCut values (10f, peak 0.85, radial); the project view is already entering on
+  the cut frame.
+- Frozen scenes (rod cuts, the PDF backdrop) show still frames for looping video/GIF tiles and sit
+  in an isolated layer under the rod.
+- PDF stack: landscape A4 cards 560×396, shift 190 px, centred at y 500.
+- Box info cards ×1.9; music ducked −6 dB for ~80 ms at each tap/tick.

@@ -2,19 +2,19 @@
  {
   "note": "s1 hand taps, ring blooms",
   "at": 16,
-  "sfx_minus_music_db": -5.7,
+  "sfx_minus_music_db": -4.7,
   "peak_err_frames": 3.3
  },
  {
   "note": "s1 ring opens",
   "at": 19,
-  "sfx_minus_music_db": -6.2,
+  "sfx_minus_music_db": -4.8,
   "peak_err_frames": 0.3
  },
  {
   "note": "s2 divider drawn (pen scratch 1)",
   "at": 155,
-  "sfx_minus_music_db": 7.0,
+  "sfx_minus_music_db": 7.1,
   "peak_err_frames": 0.6
  },
  {
@@ -32,145 +32,229 @@
  {
   "note": "s2 line closes onto the road (light knock)",
   "at": 233,
-  "sfx_minus_music_db": -9.3,
+  "sfx_minus_music_db": -9.2,
   "peak_err_frames": 0.9
  },
  {
-  "note": "s3 hand grabs the car",
-  "at": 242,
-  "sfx_minus_music_db": -12.5,
-  "peak_err_frames": 0.0
- },
- {
-  "note": "s3 car rolls",
-  "at": 278,
-  "sfx_minus_music_db": -4.2,
-  "peak_err_frames": 2.1
- },
- {
-  "note": "s3 road hop 1",
-  "at": 297,
-  "sfx_minus_music_db": -5.1,
-  "peak_err_frames": 0.3
- },
- {
-  "note": "s3 road hop 2 (quieter, anti machine-gun)",
-  "at": 356,
-  "sfx_minus_music_db": -6.5,
-  "peak_err_frames": 0.3
- },
- {
-  "note": "s4 hand taps Destroy",
-  "at": 415,
-  "sfx_minus_music_db": -2.6,
-  "peak_err_frames": 0.3
- },
- {
-  "note": "s4 designs take off",
-  "at": 419,
-  "sfx_minus_music_db": -1.6,
-  "peak_err_frames": 0.0
- },
- {
-  "note": "s4 time freezes",
-  "at": 444,
-  "sfx_minus_music_db": -2.0,
+  "note": "s3 tile outline tick 1",
+  "at": 248,
+  "sfx_minus_music_db": -13.0,
   "peak_err_frames": 0.9
  },
  {
-  "note": "s4 swell peaks into the landing",
-  "at": 533,
-  "sfx_minus_music_db": 3.1,
-  "peak_err_frames": 0.6
+  "note": "s3 tile outline tick 2",
+  "at": 264,
+  "sfx_minus_music_db": -15.7,
+  "peak_err_frames": 0.9
  },
  {
-  "note": "s4 designs land on the road (impact #1)",
-  "at": 533,
-  "sfx_minus_music_db": 3.1,
-  "peak_err_frames": 0.6
+  "note": "s3 tile outline tick 3",
+  "at": 280,
+  "sfx_minus_music_db": -16.4,
+  "peak_err_frames": 0.9
+ },
+ {
+  "note": "s3 tile outline tick 4",
+  "at": 296,
+  "sfx_minus_music_db": -13.8,
+  "peak_err_frames": 0.9
+ },
+ {
+  "note": "s4 hand taps Creatist",
+  "at": 341,
+  "sfx_minus_music_db": -14.6,
+  "peak_err_frames": 0.0
+ },
+ {
+  "note": "s4 push into the project",
+  "at": 351,
+  "sfx_minus_music_db": -3.2,
+  "peak_err_frames": 0.3
  },
  {
   "note": "s5 rod sweeps past the lens",
-  "at": 584,
-  "sfx_minus_music_db": -1.0,
+  "at": 481,
+  "sfx_minus_music_db": 1.7,
   "peak_err_frames": 0.3
  },
  {
-  "note": "s6 hand grabs the playhead",
-  "at": 593,
-  "sfx_minus_music_db": -13.9,
-  "peak_err_frames": 0.0
- },
- {
-  "note": "s6 clip 2",
-  "at": 607,
-  "sfx_minus_music_db": -13.7,
-  "peak_err_frames": 0.9
- },
- {
-  "note": "s6 clip 3",
-  "at": 621,
-  "sfx_minus_music_db": -17.5,
-  "peak_err_frames": 0.9
- },
- {
-  "note": "s6 clip 4",
-  "at": 636,
-  "sfx_minus_music_db": -16.7,
-  "peak_err_frames": 0.9
- },
- {
-  "note": "s6 push into the preview",
-  "at": 651,
-  "sfx_minus_music_db": -9.1,
-  "peak_err_frames": 0.3
- },
- {
-  "note": "s7 rod sweeps past the lens",
-  "at": 702,
-  "sfx_minus_music_db": -1.9,
-  "peak_err_frames": 0.3
- },
- {
-  "note": "s8 poke camera",
-  "at": 710,
-  "sfx_minus_music_db": -7.7,
-  "peak_err_frames": 3.9
- },
- {
-  "note": "s8 camera lifts",
-  "at": 714,
-  "sfx_minus_music_db": -6.3,
-  "peak_err_frames": 0.0
- },
- {
-  "note": "s8 poke controller",
-  "at": 739,
-  "sfx_minus_music_db": -10.8,
-  "peak_err_frames": 3.9
- },
- {
-  "note": "s8 controller lifts",
-  "at": 743,
-  "sfx_minus_music_db": -7.5,
-  "peak_err_frames": 0.0
- },
- {
-  "note": "s8 poke photo",
-  "at": 769,
-  "sfx_minus_music_db": -8.0,
-  "peak_err_frames": 3.9
- },
- {
-  "note": "s8 photo lifts (About Me)",
-  "at": 773,
+  "note": "s6 hand grabs the car",
+  "at": 493,
   "sfx_minus_music_db": -6.7,
   "peak_err_frames": 0.0
  },
  {
-  "note": "s9 stamp hits (impact #2)",
+  "note": "s6 car rolls",
+  "at": 529,
+  "sfx_minus_music_db": 3.8,
+  "peak_err_frames": 2.1
+ },
+ {
+  "note": "s6 road hop 1",
+  "at": 533,
+  "sfx_minus_music_db": -0.2,
+  "peak_err_frames": 0.6
+ },
+ {
+  "note": "s6 road hop 2 (quieter)",
+  "at": 592,
+  "sfx_minus_music_db": -6.6,
+  "peak_err_frames": 0.3
+ },
+ {
+  "note": "s7 hand taps Destroy",
+  "at": 651,
+  "sfx_minus_music_db": -1.0,
+  "peak_err_frames": 0.3
+ },
+ {
+  "note": "s7 tiles take off",
+  "at": 655,
+  "sfx_minus_music_db": 0.2,
+  "peak_err_frames": 0.0
+ },
+ {
+  "note": "s7 time freezes",
+  "at": 680,
+  "sfx_minus_music_db": -1.8,
+  "peak_err_frames": 0.9
+ },
+ {
+  "note": "s7 swell peaks into the landing",
+  "at": 769,
+  "sfx_minus_music_db": 3.1,
+  "peak_err_frames": 0.6
+ },
+ {
+  "note": "s7 tiles land on the road (impact #1)",
+  "at": 769,
+  "sfx_minus_music_db": 3.1,
+  "peak_err_frames": 0.6
+ },
+ {
+  "note": "s8 hand taps Print PDF",
   "at": 828,
-  "sfx_minus_music_db": 1.9,
+  "sfx_minus_music_db": -12.4,
+  "peak_err_frames": 0.0
+ },
+ {
+  "note": "s8 page lands 1",
+  "at": 836,
+  "sfx_minus_music_db": -7.2,
+  "peak_err_frames": 0.3
+ },
+ {
+  "note": "s8 page lands 2",
+  "at": 851,
+  "sfx_minus_music_db": -8.8,
+  "peak_err_frames": 0.3
+ },
+ {
+  "note": "s8 page lands 3",
+  "at": 860,
+  "sfx_minus_music_db": -8.7,
+  "peak_err_frames": 0.3
+ },
+ {
+  "note": "s8 page lands 4",
+  "at": 865,
+  "sfx_minus_music_db": -13.4,
+  "peak_err_frames": 0.3
+ },
+ {
+  "note": "s8 the stack fans out",
+  "at": 887,
+  "sfx_minus_music_db": -9.5,
+  "peak_err_frames": 0.3
+ },
+ {
+  "note": "s8 the cover slides out",
+  "at": 902,
+  "sfx_minus_music_db": -0.6,
+  "peak_err_frames": 0.3
+ },
+ {
+  "note": "s9 rod sweeps past the lens",
+  "at": 938,
+  "sfx_minus_music_db": -1.6,
+  "peak_err_frames": 0.3
+ },
+ {
+  "note": "s10 hand grabs the playhead",
+  "at": 947,
+  "sfx_minus_music_db": -12.8,
+  "peak_err_frames": 0.0
+ },
+ {
+  "note": "s10 clip 2",
+  "at": 961,
+  "sfx_minus_music_db": -13.5,
+  "peak_err_frames": 0.9
+ },
+ {
+  "note": "s10 clip 3",
+  "at": 975,
+  "sfx_minus_music_db": -16.6,
+  "peak_err_frames": 0.9
+ },
+ {
+  "note": "s10 clip 4",
+  "at": 990,
+  "sfx_minus_music_db": -15.8,
+  "peak_err_frames": 0.9
+ },
+ {
+  "note": "s10 push into the preview",
+  "at": 1005,
+  "sfx_minus_music_db": -9.6,
+  "peak_err_frames": 0.3
+ },
+ {
+  "note": "s11 rod sweeps past the lens",
+  "at": 1056,
+  "sfx_minus_music_db": -2.0,
+  "peak_err_frames": 0.3
+ },
+ {
+  "note": "s12 poke camera",
+  "at": 1064,
+  "sfx_minus_music_db": -6.2,
+  "peak_err_frames": 3.9
+ },
+ {
+  "note": "s12 camera lifts",
+  "at": 1068,
+  "sfx_minus_music_db": -5.0,
+  "peak_err_frames": 0.0
+ },
+ {
+  "note": "s12 poke controller",
+  "at": 1094,
+  "sfx_minus_music_db": -9.4,
+  "peak_err_frames": 3.9
+ },
+ {
+  "note": "s12 controller lifts",
+  "at": 1098,
+  "sfx_minus_music_db": -7.6,
+  "peak_err_frames": 0.0
+ },
+ {
+  "note": "s12 poke photo",
+  "at": 1123,
+  "sfx_minus_music_db": -6.3,
+  "peak_err_frames": 3.9
+ },
+ {
+  "note": "s12 photo lifts (About Me)",
+  "at": 1127,
+  "sfx_minus_music_db": -5.1,
+  "peak_err_frames": 0.0
+ },
+ {
+  "note": "s13 stamp hits (impact #2)",
+  "at": 1212,
+  "sfx_minus_music_db": 3.8,
   "peak_err_frames": 0.6
  }
 ]

@@ -71,7 +71,7 @@ if os.path.exists(pf):
                     it['print'] = 'img/print/' + base + '.jpg'
                 items.append(it)
             if items:
-                portfolio.append({**{k: prj.get(k, '') for k in ('id', 'title', 'disciplines', 'year', 'role', 'summary')},
+                portfolio.append({**{k: prj.get(k, '') for k in ('id', 'title', 'disciplines', 'year', 'role', 'summary', 'url')},
                                   'cover': prj.get('cover') if prj.get('cover') in by_src else items[0]['src'], 'items': items})
 
 with open(os.path.join(root, 'data.js'), 'w', encoding='utf-8') as fh:

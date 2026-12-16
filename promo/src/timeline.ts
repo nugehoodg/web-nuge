@@ -17,18 +17,23 @@ export const AUDIO_START_SEC = SOURCE_BEAT0 + START_BEAT * BEAT_INT; // where th
 export const beatT = (n: number) => (n - START_BEAT) * BEAT_INT + OUTPUT_AUDIO_OFFSET_SEC; // video seconds
 export const beatF = (n: number) => Math.round(beatT(n) * FPS);
 
+// v2 storyboard (DESIGN-SPEC "v2 update"): beat 96 → 185, about 43.8 s
 export const SHOTS = {
   s1_orbit: { from: 0, to: beatF(106) }, // film starts at frame 0 even with the picture offset
   s2_line: { from: beatF(106), to: beatF(112) },
-  s3_drive: { from: beatF(112), to: beatF(122) },
-  s4_destroy: { from: beatF(122), to: beatF(135) },
-  s5_cut: { from: beatF(135), to: beatF(136) },
-  s6_scrub: { from: beatF(136), to: beatF(143) },
-  s7_cut: { from: beatF(143), to: beatF(144) },
-  s8_box: { from: beatF(144), to: beatF(151) },
-  s9_stamp: { from: beatF(151), to: beatF(162) },
+  s3_bento: { from: beatF(112), to: beatF(118) },
+  s4_open: { from: beatF(118), to: beatF(128) },
+  s5_cut: { from: beatF(128), to: beatF(129) },
+  s6_drive: { from: beatF(129), to: beatF(137) },
+  s7_destroy: { from: beatF(137), to: beatF(151) },
+  s8_pdf: { from: beatF(151), to: beatF(159) },
+  s9_cut: { from: beatF(159), to: beatF(160) },
+  s10_scrub: { from: beatF(160), to: beatF(167) },
+  s11_cut: { from: beatF(167), to: beatF(168) },
+  s12_box: { from: beatF(168), to: beatF(177) },
+  s13_stamp: { from: beatF(177), to: beatF(185) },
 } as const;
-export const TOTAL = SHOTS.s9_stamp.to;
+export const TOTAL = SHOTS.s13_stamp.to;
 export type ShotKey = keyof typeof SHOTS;
 // frames of beat n relative to a shot start
 export const localBeat = (shot: { from: number }, n: number) => beatF(n) - shot.from;

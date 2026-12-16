@@ -1,0 +1,60 @@
+{
+  "provider": "freesound",
+  "query": "paper slide",
+  "license_policy": "cc0",
+  "ordering": "relevance; popularity is supporting evidence only",
+  "results": [
+    {
+      "id": "fs:648387",
+      "title": "SlidePaperOnPaper.mp3",
+      "author": "Korczu",
+      "duration_seconds": 0.448875,
+      "preview_url": "https://cdn.freesound.org/previews/648/648387_13739319-hq.mp3",
+      "downloads": 1340,
+      "page_url": "https://freesound.org/people/Korczu/sounds/648387/",
+      "license_label": "Creative Commons 0",
+      "description": "sliding paper on paper",
+      "rating": 4.8,
+      "rating_count": 21
+    },
+    {
+      "id": "fs:470189",
+      "title": "55_Coger_Foto.wav (Sliding Paper)",
+      "author": "Atrius1",
+      "duration_seconds": 0.370794,
+      "preview_url": "https://cdn.freesound.org/previews/470/470189_9982371-hq.mp3",
+      "downloads": 954,
+      "page_url": "https://freesound.org/people/Atrius1/sounds/470189/",
+      "license_label": "Creative Commons 0",
+      "description": "deslizar de un objeto como el papel sobre la madera [The sound produced by sliding a paper object over an object like a table)",
+      "rating": 4.8,
+      "rating_count": 21
+    },
+    {
+      "id": "fs:672035",
+      "title": "x3m_unfold_slidel.wav",
+      "author": "X3msnake",
+      "duration_seconds": 0.5195,
+      "preview_url": "https://cdn.freesound.org/previews/672/672035_2570152-hq.mp3",
+      "downloads": 50,
+      "page_url": "https://freesound.org/people/X3msnake/sounds/672035/",
+      "license_label": "Creative Commons 0",
+      "description": "Paper sliding, dragging across a floor",
+      "rating": null,
+      "rating_count": null
+    },
+    {
+      "id": "fs:552997",
+      "title": "Huge_Thick_Hard_01_Close_03.wav",
+      "author": "Joao_Janz",
+      "duration_seconds": 0.965958,
+      "preview_url": "https://cdn.freesound.org/previews/552/552997_9961300-hq.mp3",
+      "downloads": 36,
+      "page_url": "https://freesound.org/people/Joao_Janz/sounds/552997/",
+      "license_label": "Creative Commons 0",
+      "description": "The recordings found in this foley pack are all original recordings made by myself and they are intended for free public use to help content creators with their commercial or non-commercial projects. They are not intended for redistribution and misappropriation with monetary gain in mind. Microphones used: - Rode M5 Stereo Pair Processing applied: - Minimal Low-freq. filtering - Denoising where necessary These recordings were made with the best of intentions and with the limited resources so do not expect professional studio recorded foley. Thank you and enjoy!",
+      "rating": null,
+      "rating_count": null
+    }
+  ]
+}

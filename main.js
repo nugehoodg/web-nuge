@@ -118,7 +118,7 @@
     const items = PORTFOLIO.map((p, i) => {
       const cover = p.items.find((it) => it.src === p.cover) || p.items[0];
       const el = document.createElement('figure');
-      el.className = 'design tile';
+      el.className = 'design tile' + (p.items.length > 1 ? ' is-multi' : '');
       el.tabIndex = 0;
       el.setAttribute('role', 'button');
       el.setAttribute('aria-label', `Open project: ${p.title}`);
@@ -133,12 +133,19 @@
       }
       img.className = 'tile-media';
       el.appendChild(img);
+      if (p.items.length > 1) {
+        const badge = document.createElement('span');
+        badge.className = 'tile-stack';
+        badge.setAttribute('aria-hidden', 'true');
+        badge.innerHTML = `<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4.5" width="9.5" height="9.5" rx="1.2"/><path d="M5.5 2h7.3c.66 0 1.2.54 1.2 1.2v7.3" stroke-linecap="round"/></svg><span>${p.items.length}</span>`;
+        el.appendChild(badge);
+      }
       const cap = document.createElement('figcaption');
       cap.className = 'tile-info';
       cap.innerHTML = '<span class="tile-num"></span><strong></strong><small></small>';
       cap.children[0].textContent = String(i + 1).padStart(2, '0');
       cap.children[1].textContent = p.title;
-      cap.children[2].textContent = `${p.disciplines}${p.disciplines ? ' · ' : ''}${p.items.length} ${p.items.length === 1 ? 'piece' : 'pieces'}`;
+      cap.children[2].textContent = `${p.disciplines}${p.disciplines ? ' · ' : ''}${p.items.length} ${p.items.length === 1 ? 'piece' : 'pieces →'}`;
       el.appendChild(cap);
       el.addEventListener('keydown', (e) => {
         if ((e.key === 'Enter' || e.key === ' ') && !physics) { e.preventDefault(); window.ProjectView && window.ProjectView.open(i); }

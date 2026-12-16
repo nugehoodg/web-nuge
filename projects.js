@@ -38,7 +38,8 @@
 
   function metaRows(p) {
     const rows = [['Discipline', p.disciplines], ['Year', p.year], ['Role', p.role], ['Pieces', String(p.items.length)]];
-    return rows.filter(([, v]) => v).map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('');
+    const html = rows.filter(([, v]) => v).map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('');
+    return p.url ? html + `<dt>Link</dt><dd><a class="pv-link" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.url.replace(/^https?:\/\//, ''))} ↗</a></dd>` : html;
   }
   function plate(it, n, i) {
     const cap = `<figcaption><span>Fig ${pad(n)}.${i + 1}</span>${esc(it.title || '')}</figcaption>`;

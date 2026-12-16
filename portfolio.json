@@ -17,6 +17,41 @@
       ]
     },
     {
+      "id": "nostalgia-photobooth",
+      "title": "Nostalgia Photobooth",
+      "disciplines": "Website · Interactive UI",
+      "year": "",
+      "role": "",
+      "summary": "A retro Japanese arcade photobooth web app with interactive booth entry, 4-shot timer sequence, strip customization, and PNG export (vi-booth.vercel.app).",
+      "cover": "img/nostalgia_exterior.png",
+      "items": [
+        "img/nostalgia_exterior.png",
+        "img/nostalgia_interior.png",
+        "img/nostalgia_shooting_01.jpg",
+        "img/nostalgia_shooting_02.jpg",
+        "img/nostalgia_collected.png"
+      ]
+    },
+    {
+      "id": "reef-riches",
+      "title": "Reef Riches",
+      "disciplines": "Web Game · TIC-80",
+      "year": "",
+      "role": "",
+      "url": "https://dande-lion.itch.io/reef-riches",
+      "summary": "A web game inspired by Insaniquarium, made with TIC-80.",
+      "cover": "img/Reef_01_title.webp",
+      "items": [
+        "img/Reef_01_title.webp",
+        "img/Reef_02_feeding.webp",
+        "img/Reef_03_shop.webp",
+        "img/Reef_04_alien_zap.webp",
+        "img/Reef_05_sunken_ship.webp",
+        "img/Reef_06_abyss.webp",
+        "img/Reef_07_stage_clear.webp"
+      ]
+    },
+    {
       "id": "smoovee",
       "title": "Smoovee",
       "disciplines": "Branding",
@@ -69,12 +104,12 @@
       ]
     },
     {
-      "id": "anugerah",
-      "title": "Anugerah — Self Promotion",
+      "id": "gain-ads",
+      "title": "Gain Ads",
       "disciplines": "Branding · 3D",
       "year": "",
       "role": "",
-      "summary": "Self-promotional product render and static ad.",
+      "summary": "Product render and static ad for Gain.",
       "cover": "img/Anugerah_product_render.webp",
       "items": [
         "img/Anugerah_product_render.webp",
@@ -98,22 +133,6 @@
       ]
     },
     {
-      "id": "product-animation",
-      "title": "Product Animations",
-      "disciplines": "3D · Motion · Product",
-      "year": "",
-      "role": "",
-      "summary": "Short 3D product animations.",
-      "cover": "videos/oinko.webm",
-      "items": [
-        "videos/oinko.webm",
-        "videos/taila.webm",
-        "videos/fishcannies.webm",
-        "videos/milkies.webm",
-        "videos/vending_01.webm"
-      ]
-    },
-    {
       "id": "3d-loops",
       "title": "3D Loops",
       "disciplines": "3D · Motion",
@@ -127,7 +146,12 @@
         "img/money_01.gif",
         "img/coffee_02.gif",
         "img/breadshop.gif",
-        "img/martino.png"
+        "img/martino.png",
+        "videos/oinko.webm",
+        "videos/taila.webm",
+        "videos/fishcannies.webm",
+        "videos/milkies.webm",
+        "videos/vending_01.webm"
       ]
     },
     {

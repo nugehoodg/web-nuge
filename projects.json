@@ -15,7 +15,7 @@
     "image": "img/design_01.webp"
   },
   {
-    "title": "Anugerah Product Render",
+    "title": "Gain Product Render",
     "tags": [
       "3d",
       "product"
@@ -143,7 +143,7 @@
     "image": "img/army3.webp"
   },
   {
-    "title": "Anugerah Static Ad",
+    "title": "Gain Static Ad",
     "tags": [
       "poster",
       "branding"
@@ -463,5 +463,101 @@
       "branding"
     ],
     "image": "img/CT_lettermark-transparent.png"
+  },
+  {
+    "title": "Nostalgia Photobooth — Exterior",
+    "tags": [
+      "website",
+      "ui"
+    ],
+    "image": "img/nostalgia_exterior.png"
+  },
+  {
+    "title": "Nostalgia Photobooth — Interior",
+    "tags": [
+      "website",
+      "ui"
+    ],
+    "image": "img/nostalgia_interior.png"
+  },
+  {
+    "title": "Nostalgia Photobooth — Shooting 01",
+    "tags": [
+      "website",
+      "ui"
+    ],
+    "image": "img/nostalgia_shooting_01.jpg"
+  },
+  {
+    "title": "Nostalgia Photobooth — Shooting 02",
+    "tags": [
+      "website",
+      "ui"
+    ],
+    "image": "img/nostalgia_shooting_02.jpg"
+  },
+  {
+    "title": "Nostalgia Photobooth — Strip Output",
+    "tags": [
+      "website",
+      "ui"
+    ],
+    "image": "img/nostalgia_collected.png"
+  },
+  {
+    "title": "Reef Riches — Title Screen",
+    "tags": [
+      "game",
+      "web"
+    ],
+    "image": "img/Reef_01_title.webp"
+  },
+  {
+    "title": "Reef Riches — Feeding",
+    "tags": [
+      "game",
+      "web"
+    ],
+    "image": "img/Reef_02_feeding.webp"
+  },
+  {
+    "title": "Reef Riches — Shop",
+    "tags": [
+      "game",
+      "web"
+    ],
+    "image": "img/Reef_03_shop.webp"
+  },
+  {
+    "title": "Reef Riches — Alien Zap",
+    "tags": [
+      "game",
+      "web"
+    ],
+    "image": "img/Reef_04_alien_zap.webp"
+  },
+  {
+    "title": "Reef Riches — Sunken Ship",
+    "tags": [
+      "game",
+      "web"
+    ],
+    "image": "img/Reef_05_sunken_ship.webp"
+  },
+  {
+    "title": "Reef Riches — Abyss",
+    "tags": [
+      "game",
+      "web"
+    ],
+    "image": "img/Reef_06_abyss.webp"
+  },
+  {
+    "title": "Reef Riches — Stage Clear",
+    "tags": [
+      "game",
+      "web"
+    ],
+    "image": "img/Reef_07_stage_clear.webp"
   }
 ]

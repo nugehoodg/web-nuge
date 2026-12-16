@@ -13,10 +13,10 @@ import { Counter } from './graphic';
 // α .32→.14 blur 3→25, ambient α .09→.22 blur 14→54, drifting right-down. Items carry no own shadow.
 // Shadows are silhouettes of the item PNG (shape-true), not boxes.
 
-const SHOT = SHOTS.s8_box;
+const SHOT = SHOTS.s12_box;
 const A = layout.about;
 const LIFT_PX = 28, LIFT_S = 1.08;
-const TIP_SCALE = 1.45; // review Q11: the site's 14px card text is too small at video scale
+const TIP_SCALE = 1.9; // review Q11 (v1 1.45, v2 1.9): body text near the 32px floor at video scale
 const outCubic = (t: number) => 1 - Math.pow(1 - clamp01(t), 3);
 const inCubic = (t: number) => Math.pow(clamp01(t), 3);
 
@@ -42,7 +42,7 @@ const ITEMS: { k: ItemKey; src: string; rot: number }[] = [
 export const S8Box: React.FC = () => {
   const f = useCurrentFrame();
   const fps = 30;
-  const P = { camera: localBeat(SHOT, 144), controller: localBeat(SHOT, 146), photo: localBeat(SHOT, 148) };
+  const P = { camera: localBeat(SHOT, 168), controller: localBeat(SHOT, 170), photo: localBeat(SHOT, 172) };
   const motionOf = (k: ItemKey) => {
     if (k === 'camera') return scanMotion(f - P.camera - 2);
     if (k === 'controller') return scanMotion(f - P.controller - 2);
@@ -70,7 +70,8 @@ export const S8Box: React.FC = () => {
   const tips: Record<string, { src: string; x: number; y: number; w: number; h: number }> = {
     camera: { src: 'textures/tip-camera.png', x: A.items.camera.x - A.tip_camera.w + 40, y: A.items.camera.y + 10, w: A.tip_camera.w, h: A.tip_camera.h },
     controller: { src: 'textures/tip-controller.png', x: A.items.controller.x + A.items.controller.w - 30, y: A.items.controller.y + 30, w: A.tip_controller.w, h: A.tip_controller.h },
-    photo: { src: 'textures/tip-photo.png', x: A.items.photo.x + A.items.photo.w - 10, y: A.items.photo.y - 40, w: A.tip_photo.w, h: A.tip_photo.h },
+    // clamped so the enlarged About Me card stays inside the frame
+    photo: { src: 'textures/tip-photo.png', x: Math.min(A.items.photo.x + A.items.photo.w - 10, 1920 - 40 - A.tip_photo.w * TIP_SCALE), y: A.items.photo.y - 40, w: A.tip_photo.w, h: A.tip_photo.h },
   };
   return (
     <AbsoluteFill style={{ background: '#fff', overflow: 'hidden' }}>

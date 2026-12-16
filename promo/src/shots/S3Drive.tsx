@@ -13,17 +13,18 @@ import { CAR, DESIGNS, DesignCard, G, GraphicChrome, MAX_SCROLL, ROAD_W, ROAD_Y,
 // 1.035x), blur only on small elements, 0x chrome that never moves (title, road, toggle, counter).
 // Site behaviour kept: dragging the car scrolls the wall; car x = scroll/maxScroll · (roadW − car).
 
-const SHOT = SHOTS.s3_drive;
+const SHOT = SHOTS.s6_drive;
 const DRIVE_EASE = bezier(0.45, 0, 0.18, 1);
-const D0 = 6, DDUR = 106;
+const D0 = 6, DDUR = 80; // review v2 #5: the lift (+8f, 22f) now lands inside the 118f shot
 
 // hero = a top-row piece that lands near the centre after a ~1500px drive
 export const HERO = (() => {
-  const cands = DESIGNS.filter((d) => d.type === 'image' && d.y < 300 && d.w <= d.h * 1.1);
+  // bento: any top-row tile; the drive ends with it centred, then it lifts with its caption
+  const cands = DESIGNS.filter((d) => d.y < 300 && d.x > 700);
   let best = cands[0], bestErr = 1e9;
   for (const d of cands) {
     const drive = d.x + d.w / 2 - 960;
-    const err = Math.abs(drive - 1500); // review V2: ~1500px keeps peak speed near the demo's range
+    const err = Math.abs(drive - 1200); // shorter drive keeps peak speed near the demo's range
     if (err < bestErr) { best = d; bestErr = err; }
   }
   return best;
@@ -48,7 +49,7 @@ export const S3Drive: React.FC = () => {
     const k = (f - s) / 10;
     return k > 0 && k < 1 ? Math.sin(k * Math.PI) * 10 : 0;
   };
-  const hop = hopAt(116) + hopAt(120);
+  const hop = hopAt(132) + hopAt(136);
   const lift = ramp(f, D0 + DDUR + 8, 22, EASE.out);
   const v = driveAt(f + 0.5) - driveAt(f - 0.5);
   const vNear = -2 * v;
@@ -82,7 +83,7 @@ export const S3Drive: React.FC = () => {
       {DESIGNS.map((d, i) => {
         const x = d.x - drive - (d.y > 400 ? row2Lag : 0);
         if (x > 2000 || x + d.w < -80) return null;
-        const enter = EASE.out(clamp01((f - Math.max(0, d.x / 140)) / 14));
+        const enter = 1; // v2: the tiles are already lit (shot 3); this shot opens on the full wall
         const hero = d === HERO;
         const e = hero ? mix(6, 26, lift) : 6;
         return (

@@ -14,11 +14,11 @@ import { DRIVE_FINAL } from './S3Drive';
 // perspective 1800. Frozen pieces keep their in-flight pose. Hold after the action.
 // Landing on b132 is full-frame impact #1: stop-shake 14px·e^(−t/1.8) (crash-zoom-punch envelope).
 
-const SHOT = SHOTS.s4_destroy;
-const TAP = localBeat(SHOT, 124);
-const FREEZE = localBeat(SHOT, 126);
-const RESUME = localBeat(SHOT, 131);
-const LAND = localBeat(SHOT, 132);
+const SHOT = SHOTS.s7_destroy;
+const TAP = localBeat(SHOT, 140);
+const FREEZE = localBeat(SHOT, 142);
+const RESUME = localBeat(SHOT, 147);
+const LAND = localBeat(SHOT, 148);
 const FLOOR = G.road.y + ROAD_Y; // the dotted road line is the floor, as on the site
 
 const speedAt = (f: number) => {
@@ -50,17 +50,17 @@ const PIECES: Piece[] = (() => {
     .sort((a, b) => a.cx - b.cx)
     .map(({ d }) => {
       const x0 = d.x - DRIVE_FINAL + d.w / 2, y0 = d.y + d.h / 2;
-      const flat = rnd() < 0.62;
-      const aL = (flat ? 0 : rnd() < 0.5 ? 90 : -90) + (rnd() - 0.5) * 18;
+      // v2 (final review #3): every piece comes to rest ON the road, lying on its long side, so
+      // nothing hangs in the air and big tiles stay clear of the title and the Print PDF corner.
+      // Pieces overlap side by side (later ones on top) instead of stacking upward.
+      const lie = d.w >= d.h ? 0 : (rnd() < 0.5 ? 90 : -90);
+      const aL = lie + (rnd() - 0.5) * 10;
       const rad = (aL * Math.PI) / 180;
       const bw = Math.abs(d.w * Math.cos(rad)) + Math.abs(d.h * Math.sin(rad));
       const bh = Math.abs(d.w * Math.sin(rad)) + Math.abs(d.h * Math.cos(rad));
       const xL = Math.max(bw / 2 + 20, Math.min(1900 - bw / 2, x0 + (rnd() - 0.5) * 140));
-      const c0 = Math.max(0, Math.floor((xL - bw / 2) / 30)), c1 = Math.min(63, Math.floor((xL + bw / 2) / 30));
-      let base = 0;
-      for (let c = c0; c <= c1; c++) base = Math.max(base, bins[c]);
-      const yL = FLOOR - base - bh / 2;
-      for (let c = c0; c <= c1; c++) bins[c] = Math.min(170, base + bh * 0.2); // pieces settle into each other, low pile
+      const yL = FLOOR - bh / 2 + 2;
+      void bins;
       const tl = E_LAND + Math.round((rnd() - 0.6) * 4); // landings bunch on the beat
       const vy0 = -(8 + rnd() * 5); // review B2: a visible pop before the slowdown
       const g = (2 * (yL - y0 - vy0 * tl)) / (tl * tl);

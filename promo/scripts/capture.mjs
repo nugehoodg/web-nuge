@@ -22,7 +22,9 @@ await page.setViewport({ width: 1920, height: 1080, deviceScaleFactor: 2 });
 await page.goto(BASE, { waitUntil: 'networkidle2', timeout: 180000 });
 await page.evaluate(() => document.fonts.ready);
 // Hide the site's own toy cursor and orbit/confetti layers we rebuild ourselves.
-await page.addStyleTag({ content: `#toyCursor,#confetti{display:none!important} html{scroll-behavior:auto!important}` });
+await page.addStyleTag({ content: `#toyCursor,#confetti,.to-top{display:none!important} html{scroll-behavior:auto!important}
+  [data-reveal],[data-reveal] .tile-info{opacity:1!important;translate:none!important;scale:none!important;rotate:none!important;clip-path:none!important;filter:none!important;transition:none!important}
+  .car-puff,.car-drag-label{display:none!important}` });
 
 const layout = {};
 const rectOf = async (sel, rel = null) => page.evaluate((sel, rel) => {
@@ -73,16 +75,26 @@ layout.graphic = {
   destroyWord: (await rectOf('#destroyBtn [data-mode="destroy"]', '#graphic'))[0],
   hint: (await rectOf('#gdHint', '#graphic'))[0],
   trackW: await page.evaluate(() => document.getElementById('track').scrollWidth),
+  // bento tiles (one per project in portfolio.json); src = the tile's cover
   designs: await page.evaluate(() => {
-    const items = window.PROJECTS || [];
-    return [...document.querySelectorAll('.design')].map((el, i) => {
+    const P = window.PORTFOLIO || [];
+    return [...document.querySelectorAll('.tile')].map((el, i) => {
+      const p = P[i]; const cover = p.items.find((x) => x.src === p.cover) || p.items[0];
       const m = el.style.transform.match(/translate3d\(([-\d.]+)px,\s*([-\d.]+)px/);
-      return { i, src: items[i] && items[i].src, type: items[i] && items[i].type, title: items[i] && items[i].title,
+      return { i, project: p.id, title: p.title, pieces: p.items.length, disciplines: p.disciplines, src: cover.src, type: cover.type,
         x: m ? +m[1] : 0, y: m ? +m[2] : 0, w: parseFloat(el.style.width), h: parseFloat(el.style.height) };
     });
   }),
+  pdf: (await rectOf('#pdfBtn', '#graphic'))[0],
 };
 await shotEl('.section-title', 'graphic-title.png');
+await shotEl('#pdfBtn', 'graphic-pdf.png');
+// Creatist tile with its hover caption (shown when the hand taps it)
+await page.evaluate(() => { const t = document.querySelector('.tile'); t.classList.add('cap-on'); });
+await page.addStyleTag({ content: '.tile.cap-on .tile-info{opacity:1!important;translate:none!important}' });
+await sleep(300);
+await shotEl('.tile', 'tile-creatist-hover.png', false);
+await page.evaluate(() => document.querySelector('.tile').classList.remove('cap-on'));
 await shotEl('.gd-bottom', 'graphic-bottom.png');
 layout.graphic.bottom = (await rectOf('.gd-bottom', '#graphic'))[0];
 // Destroy-pressed state of the toggle (Arrange active) for after the tap
@@ -91,7 +103,16 @@ await page.evaluate(() => { document.getElementById('gdHint').textContent = 'Gra
 await sleep(300);
 await shotEl('.gd-bottom', 'graphic-bottom-destroyed.png');
 await page.evaluate(() => document.getElementById('destroyBtn').setAttribute('aria-pressed', 'false'));
-await page.evaluate(() => { document.getElementById('gdHint').textContent = 'Drag the car'; });
+await page.evaluate(() => { document.getElementById('gdHint').textContent = 'Drag the car · tap a project'; });
+// project view: Creatist, top of the view, every figure loaded
+await page.evaluate(() => window.ProjectView.open(0));
+await sleep(800);
+await page.evaluate(async () => { await Promise.all([...document.querySelectorAll('#projectView img')].map((i) => i.decode().catch(() => {}))); });
+await sleep(600);
+await shotView('pv-creatist.png');
+layout.pv = { plates: await rectOf('#projectView .pv-plate'), title: (await rectOf('#pvTitle'))[0] };
+await page.evaluate(() => window.ProjectView.close());
+await sleep(500);
 
 // ---------- 3. video editing ----------
 await toSection('video');

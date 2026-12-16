@@ -5,7 +5,7 @@ const [out, which = 'all', shots] = process.argv.slice(2);
 const log = (m) => console.log(new Date().toISOString().slice(11, 19), m);
 const browser = await puppeteer.launch({ executablePath: 'C:/Program Files/Google/Chrome/Application/chrome.exe', headless: 'new', protocolTimeout: 600000 });
 const page = await browser.newPage();
-await page.setViewport({ width: 1366, height: 768 });
+await page.setViewport({ width: 1366, height: 768, deviceScaleFactor: 2 });
 await page.goto('http://localhost:5173/', { waitUntil: 'load', timeout: 120000 });
 log('loaded');
 await page.evaluate((which) => { window.print = () => {}; which === 'all' ? window.ProjectView.printAll() : window.ProjectView.print([+which]); }, which);

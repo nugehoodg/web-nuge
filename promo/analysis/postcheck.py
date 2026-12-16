@@ -23,10 +23,11 @@ offset_s = lag / sr
 
 # 2. beats measured in the render
 _, beats = librosa.beat.beat_track(y=librosa.effects.hpss(y)[1], sr=sr, tightness=400, units='time')
-anchors = {'s2 line starts b106': 106, 's3 drop / grab b112': 112, 'road hop b116': 116, 'road hop b120': 120,
-           'Destroy tap b124': 124, 'freeze b126': 126, 'resume b131': 131, 'landing b132 (impact 1)': 132,
-           'scrub b136': 136, 'clip b137': 137, 'clip b138': 138, 'clip b139': 139, 'push b140': 140,
-           'box b144': 144, 'controller b146': 146, 'photo b148': 148, 'stamp b152 (impact 2)': 152, 'URL b154': 154}
+anchors = {'s2 line starts b106': 106, 'drop / bento b112': 112, 'tap Creatist b119': 119, 'drive cut b129': 129,
+           'road hop b132': 132, 'road hop b136': 136, 'Destroy tap b140': 140, 'freeze b142': 142, 'resume b147': 147,
+           'landing b148 (impact 1)': 148, 'tap Print PDF b152': 152, 'fan b156': 156, 'cover out b157': 157,
+           'scrub b160': 160, 'clip b161': 161, 'clip b162': 162, 'clip b163': 163, 'push b164': 164,
+           'box b168': 168, 'controller b170': 170, 'photo b172': 172, 'stamp b178 (impact 2)': 178, 'URL b180': 180}
 rows = []
 for name, b in anchors.items():
     design_f = round(((b - START) * T + OFFSET) * FPS)

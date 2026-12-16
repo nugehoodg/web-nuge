@@ -1,0 +1,60 @@
+{
+  "provider": "freesound",
+  "query": "card shuffle",
+  "license_policy": "cc0",
+  "ordering": "relevance; popularity is supporting evidence only",
+  "results": [
+    {
+      "id": "fs:817574",
+      "title": "shuffle05",
+      "author": "SilverDubloons",
+      "duration_seconds": 0.975238,
+      "preview_url": "https://cdn.freesound.org/previews/817/817574_15868577-hq.mp3",
+      "downloads": 83,
+      "page_url": "https://freesound.org/people/SilverDubloons/sounds/817574/",
+      "license_label": "Creative Commons 0",
+      "description": "Deck of plastic playing cards being riffled together. Recorded with a blue yeti.",
+      "rating": null,
+      "rating_count": null
+    },
+    {
+      "id": "fs:843344",
+      "title": "Card slide",
+      "author": "BapttX",
+      "duration_seconds": 0.533333,
+      "preview_url": "https://cdn.freesound.org/previews/843/843344_18375445-hq.mp3",
+      "downloads": 373,
+      "page_url": "https://freesound.org/people/BapttX/sounds/843344/",
+      "license_label": "Creative Commons 0",
+      "description": "A sound of a card sliding 🃏 Recorded with a PreSonus Revelator 🎤",
+      "rating": 5.0,
+      "rating_count": 9
+    },
+    {
+      "id": "fs:571577",
+      "title": "Playing Card Deal Variation 1",
+      "author": "el_boss",
+      "duration_seconds": 0.754263,
+      "preview_url": "https://cdn.freesound.org/previews/571/571577_9129912-hq.mp3",
+      "downloads": 675,
+      "page_url": "https://freesound.org/people/el_boss/sounds/571577/",
+      "license_label": "Creative Commons 0",
+      "description": "A two-part variation of a card dealing onto a wooden table. This can be used for a card use sound effect in video games.",
+      "rating": 4.9,
+      "rating_count": 18
+    },
+    {
+      "id": "fs:554208",
+      "title": "cardsound32562",
+      "author": "memes_hodachy",
+      "duration_seconds": 0.753764,
+      "preview_url": "https://cdn.freesound.org/previews/554/554208_12395540-hq.mp3",
+      "downloads": 704,
+      "page_url": "https://freesound.org/people/memes_hodachy/sounds/554208/",
+      "license_label": "Creative Commons 0",
+      "description": "flip card playing sound",
+      "rating": 4.3,
+      "rating_count": 12
+    }
+  ]
+}

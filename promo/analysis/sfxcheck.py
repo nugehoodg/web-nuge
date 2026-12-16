@@ -5,7 +5,9 @@ def wav(v):
     p = os.path.join(tempfile.gettempdir(), os.path.basename(v) + '.wav')
     subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', v, '-vn', '-ac', '1', '-ar', '48000', p], check=True)
     return sf.read(p)[0]
-a, b = wav('out/promo.mp4'), wav('out/promo-nobgm.mp4')
+import sys
+VID = sys.argv[1] if len(sys.argv) > 1 else 'out/promo.mp4'
+a, b = wav(VID), wav(VID.replace('.mp4', '-nobgm.mp4'))
 n = min(len(a), len(b)); a, b = a[:n], b[:n]; music = a - b
 sr, FPS = 48000, 30
 # cue action frames as rendered (from the source table)

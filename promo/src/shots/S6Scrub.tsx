@@ -13,11 +13,11 @@ import { Counter } from './graphic';
 // (out cubic), then ≥30f stillness. Adapted: the travelling element is the playhead dragged by the
 // toy hand; the ticks are clips 1–4; their reaction is the preview switching clip ON the beat.
 
-const SHOT = SHOTS.s6_scrub;
+const SHOT = SHOTS.s10_scrub;
 const V = layout.video;
 const CLIPS = V.clips.slice(0, 4);
 const FILES = ['01', '02', '03', '04'];
-const B = [136, 137, 138, 139, 140].map((b) => localBeat(SHOT, b)); // 0,15,30,44,59
+const B = [160, 161, 162, 163, 164].map((b) => localBeat(SHOT, b));
 const STOP = B[4];
 
 // playhead x (screen), crossing each clip start exactly on its beat

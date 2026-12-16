@@ -1,6 +1,7 @@
 import React from 'react';
 import { AbsoluteFill, Freeze, useCurrentFrame } from 'remotion';
 import { bezier, clamp01, mix } from '../lib/motion';
+import { StillMedia } from '../shots/graphic';
 
 // transition-hidden-cut · invisible-cut. A defocused foreground occluder sweeps right→left in
 // 14f (bezier .3,0,.7,1); a soft near-shadow runs ahead of it; the hard cut sits on the frame
@@ -28,15 +29,21 @@ export const RodCut: React.FC<{ before: React.ReactNode; beforeFrame: number; af
   void covered;
   return (
     <AbsoluteFill style={{ overflow: 'hidden', background: '#fff' }}>
-      {showAfter ? <Freeze frame={afterFrame}>{after}</Freeze> : <Freeze frame={beforeFrame}>{before}</Freeze>}
+      {/* the frozen scene lives in its own stacking context underneath, so nothing inside it
+          (z-indexed clips, counters, the preview) can draw over the rod (final review v2 #2) */}
+      <div style={{ position: 'absolute', inset: 0, zIndex: 0, isolation: 'isolate' }}>
+        <StillMedia.Provider value>
+          {showAfter ? <Freeze frame={afterFrame}>{after}</Freeze> : <Freeze frame={beforeFrame}>{before}</Freeze>}
+        </StillMedia.Provider>
+      </div>
       {/* near shadow running ahead */}
       <div style={{
-        position: 'absolute', top: -400, height: 1880, left: left - 640, width: 640,
+        position: 'absolute', zIndex: 10, top: -400, height: 1880, left: left - 640, width: 640,
         background: 'linear-gradient(to right, rgba(0,0,0,0), rgba(0,0,0,.16))', transform: 'rotate(-14deg)', transformOrigin: '100% 50%',
       }} />
       {/* the rod, out of focus, tilted like the hand's rod */}
       <div style={{
-        position: 'absolute', top: -500, height: 2080, left, width: total, transform: 'rotate(-14deg)', transformOrigin: '50% 50%',
+        position: 'absolute', zIndex: 11, top: -500, height: 2080, left, width: total, transform: 'rotate(-14deg)', transformOrigin: '50% 50%',
         filter: 'blur(26px)',
         background: `linear-gradient(to right,
           rgba(243,243,243,0) 0px, rgba(243,243,243,1) ${SOFT}px,
@@ -45,7 +52,7 @@ export const RodCut: React.FC<{ before: React.ReactNode; beforeFrame: number; af
       }} />
       {/* ink rim on the leading edge */}
       <div style={{
-        position: 'absolute', top: -500, height: 2080, left: left + SOFT - 30, width: 46, transform: 'rotate(-14deg)',
+        position: 'absolute', zIndex: 12, top: -500, height: 2080, left: left + SOFT - 30, width: 46, transform: 'rotate(-14deg)',
         background: '#0a0a0a', filter: 'blur(14px)', opacity: 0.55,
       }} />
     </AbsoluteFill>

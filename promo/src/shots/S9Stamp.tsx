@@ -14,11 +14,11 @@ import { BlurSlideLine } from '../components/BlurSlide';
 // splits, never the background; ≥40f true stillness after.
 // The two plates are the stamp's own inks: orange and black, multiplied on white.
 
-const SHOT = SHOTS.s9_stamp;
-const HIT = localBeat(SHOT, 152); // 15
-const SNAP = localBeat(SHOT, 154); // ~44: residual 20·e^(−29/60) ≈ 12px
+const SHOT = SHOTS.s13_stamp;
+const HIT = localBeat(SHOT, 178);
+const SNAP = localBeat(SHOT, 180); // ~29f after the hit: residual ≈ 12px
 const URL_AT = SNAP + 4;
-const RULE_AT = localBeat(SHOT, 155);
+const RULE_AT = localBeat(SHOT, 181);
 const SIZE = 300;
 const C = { x: 960, y: 420 };
 

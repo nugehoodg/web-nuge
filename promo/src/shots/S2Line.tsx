@@ -75,7 +75,7 @@ export const S2Line: React.FC = () => {
         </div>
         {/* graphic design screen coming up from below */}
         <div style={{ position: 'absolute', left: 0, top: SEC - cam, width: 1920, height: 1080 }}>
-          <GraphicChrome counterAlpha={clamp01((f - B_END) / 10)} />
+          <GraphicChrome counterAlpha={clamp01((f - B_END) / 10)} pdfAlpha={0} />
           <Road carX={0} A={0} t={0} reveal={roadReveal} showCar={false} />
           <Img src={staticFile('ui/carbon--car.png')} style={{
             position: 'absolute', left: G.road.x, top: G.road.y + ROAD_Y - G.car.w + 4, width: G.car.w, height: G.car.w,
