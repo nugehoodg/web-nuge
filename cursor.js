@@ -1,6 +1,5 @@
-/* Toy hand pointer: a plastic pointing hand on a telescoping rod held by its far end.
-   The fingertip is the click point; the rod trails behind with springy inertia.
-   Click to tap, hold to extend the rod. Mouse/trackpad only. */
+/* Toy hand pointer: a floating plastic pointing hand with springy inertia.
+   The fingertip is the click point. Click to tap, hold to press. Mouse/trackpad only. */
 (() => {
   const fine = matchMedia('(hover: hover) and (pointer: fine)');
   if (!fine.matches) return;
@@ -30,7 +29,6 @@
         <feMerge><feMergeNode in="shadow"/><feMergeNode in="edge"/><feMergeNode in="SourceGraphic"/></feMerge>
       </filter>
     </defs>
-    <g id="tcStick"></g>
     <g id="tcRipples"></g>
     <g id="tcHand">
       <g id="tcHandInner" filter="url(#tcOutline)">
@@ -60,32 +58,8 @@
   window.toyCursor = { enabled: () => enabled, toggle: () => setEnabled(!enabled), set: setEnabled };
   setEnabled(enabled);
 
-  const stickG = svg.querySelector('#tcStick');
   const handG = svg.querySelector('#tcHand');
   const ripplesG = svg.querySelector('#tcRipples');
-
-  const line = (stroke, width) => {
-    const el = document.createElementNS(NS, 'line');
-    el.setAttribute('stroke', stroke);
-    el.setAttribute('stroke-width', width);
-    el.setAttribute('stroke-linecap', 'round');
-    return el;
-  };
-  // telescoping rod: three nested tubes, thickest at the held end
-  const tubes = [9, 6.8, 4.8].map((w) => {
-    const outline = line('#0a0a0a', w + 2.8), fill = line('#f3f3f3', w);
-    stickG.append(outline, fill);
-    return { outline, fill };
-  });
-  const shine = line('#fff', 1.6);
-  stickG.appendChild(shine);
-  // end cap on the held end of the rod
-  const cap = document.createElementNS(NS, 'circle');
-  cap.setAttribute('r', 6.5);
-  cap.setAttribute('fill', '#2a2a2a');
-  cap.setAttribute('stroke', '#0a0a0a');
-  cap.setAttribute('stroke-width', 1.4);
-  stickG.appendChild(cap);
 
   const HAND_SCALE = 1.1;
   const ATTACH = { x: 8.5, y: 63 };          // where the rod meets the cuff, in hand space
@@ -142,11 +116,6 @@
       { duration: 420, easing: 'cubic-bezier(.2,.7,.3,1)' }).onfinish = () => c.remove();
   }
 
-  const setLine = (el, x1, y1, x2, y2) => {
-    el.setAttribute('x1', x1.toFixed(1)); el.setAttribute('y1', y1.toFixed(1));
-    el.setAttribute('x2', x2.toFixed(1)); el.setAttribute('y2', y2.toFixed(1));
-  };
-
   let last = performance.now();
   function frame(t) {
     const dt = Math.min(0.033, (t - last) / 1000);
@@ -193,24 +162,10 @@
       tx = bx + dx / d * L; ty = by + dy / d * L;
       dx = tx - bx; dy = ty - by;
 
-      // the hand faces away from the rod
+      // the hand faces away from its trailing inertia point
       theta = Math.atan2(dy, dx) - Math.PI / 2;
       handG.setAttribute('transform',
         `translate(${tipX.toFixed(2)} ${tipY.toFixed(2)}) rotate(${(theta * 180 / Math.PI).toFixed(2)}) scale(${(s * (2 - sq)).toFixed(3)} ${(s * sq).toFixed(3)})`);
-
-      // tubes from the held end (thick) to the hand (thin)
-      const ux = dx / L, uy = dy / L;
-      const seg = [0, L * 0.42, L * 0.71, L];
-      const pt = (dist) => [tx - ux * dist, ty - uy * dist];
-      tubes.forEach((tb, i) => {
-        const [x1, y1] = pt(seg[i]);
-        const [x2, y2] = pt(seg[i + 1]);
-        setLine(tb.outline, x1, y1, x2, y2);
-        setLine(tb.fill, x1, y1, x2, y2);
-      });
-      const nx = -uy, ny = ux;
-      setLine(shine, tx - ux * 8 + nx * 1.8, ty - uy * 8 + ny * 1.8, bx + nx, by + ny);
-      cap.setAttribute('cx', tx.toFixed(1)); cap.setAttribute('cy', ty.toFixed(1));
     }
     requestAnimationFrame(frame);
   }
