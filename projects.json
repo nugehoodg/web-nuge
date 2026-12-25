@@ -559,5 +559,122 @@
       "web"
     ],
     "image": "img/Reef_07_stage_clear.webp"
+  },
+  {
+    "title": "Specialty Coffee — Brand Identity",
+    "tags": [
+      "branding",
+      "identity"
+    ],
+    "image": "img/Kopi2_Identity.webp"
+  },
+  {
+    "title": "Specialty Coffee — Wordmark",
+    "tags": [
+      "branding",
+      "logo"
+    ],
+    "image": "img/Kopi2_Wordmark.webp"
+  },
+  {
+    "title": "Specialty Coffee — Lettermark",
+    "tags": [
+      "branding",
+      "logo"
+    ],
+    "image": "img/Kopi2_Lettermark.webp"
+  },
+  {
+    "title": "Specialty Coffee — Coffee Cup Design",
+    "tags": [
+      "branding",
+      "packaging",
+      "product"
+    ],
+    "image": "img/Kopi2_Coffee-Cup.webp"
+  },
+  {
+    "title": "Specialty Coffee — Seasonal Drink",
+    "tags": [
+      "branding",
+      "social",
+      "poster"
+    ],
+    "image": "img/Kopi2_Seasonal.webp"
+  },
+  {
+    "title": "Specialty Coffee — Store Atmosphere",
+    "tags": [
+      "branding",
+      "social"
+    ],
+    "image": "img/Kopi2_Store-Atmosphere.webp"
+  },
+  {
+    "title": "Specialty Coffee — Educational Feed",
+    "tags": [
+      "branding",
+      "social"
+    ],
+    "image": "img/Kopi2_Educational.webp"
+  },
+  {
+    "title": "Beauty Brand — Brand Identity",
+    "tags": [
+      "branding",
+      "identity"
+    ],
+    "image": "img/Fioly_Identity.webp"
+  },
+  {
+    "title": "Beauty Brand — Wordmark",
+    "tags": [
+      "branding",
+      "logo"
+    ],
+    "image": "img/Fioly_wordmark.webp"
+  },
+  {
+    "title": "Beauty Brand — Lettermark",
+    "tags": [
+      "branding",
+      "logo"
+    ],
+    "image": "img/Fioly_lettermark.webp"
+  },
+  {
+    "title": "Beauty Brand — Product Launch",
+    "tags": [
+      "branding",
+      "social",
+      "product"
+    ],
+    "image": "img/Fioly_product-lunch.webp"
+  },
+  {
+    "title": "Beauty Brand — Ingredients Spotlight",
+    "tags": [
+      "branding",
+      "social",
+      "product"
+    ],
+    "image": "img/Fioly_ingredients.webp"
+  },
+  {
+    "title": "Beauty Brand — Skincare Tips",
+    "tags": [
+      "branding",
+      "social"
+    ],
+    "image": "img/Fioly_tips.webp"
+  },
+  {
+    "title": "Beauty Brand — Printed Collateral",
+    "tags": [
+      "branding",
+      "print",
+      "product"
+    ],
+    "image": "img/Fioly_printed.webp"
   }
 ]

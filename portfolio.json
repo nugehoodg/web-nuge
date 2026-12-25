@@ -52,6 +52,42 @@
       ]
     },
     {
+      "id": "specialty-coffee",
+      "title": "Specialty Coffee",
+      "disciplines": "Branding · Identity · Social",
+      "year": "",
+      "role": "",
+      "summary": "Brand identity for Kopi², an approachable, contemporary specialty coffee shop for urban professionals and coffee enthusiasts.",
+      "cover": "img/Kopi2_Identity.webp",
+      "items": [
+        "img/Kopi2_Identity.webp",
+        "img/Kopi2_Wordmark.webp",
+        "img/Kopi2_Lettermark.webp",
+        "img/Kopi2_Coffee-Cup.webp",
+        "img/Kopi2_Seasonal.webp",
+        "img/Kopi2_Store-Atmosphere.webp",
+        "img/Kopi2_Educational.webp"
+      ]
+    },
+    {
+      "id": "beauty-brand",
+      "title": "Beauty Brand",
+      "disciplines": "Branding · Identity · Social",
+      "year": "",
+      "role": "",
+      "summary": "Brand identity for Fioly, a clean, modern skincare and beauty brand featuring its Bright Life Sunscreen launch and social campaign.",
+      "cover": "img/Fioly_Identity.webp",
+      "items": [
+        "img/Fioly_Identity.webp",
+        "img/Fioly_wordmark.webp",
+        "img/Fioly_lettermark.webp",
+        "img/Fioly_product-lunch.webp",
+        "img/Fioly_ingredients.webp",
+        "img/Fioly_tips.webp",
+        "img/Fioly_printed.webp"
+      ]
+    },
+    {
       "id": "smoovee",
       "title": "Smoovee",
       "disciplines": "Branding",
