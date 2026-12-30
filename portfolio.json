@@ -187,7 +187,21 @@
         "videos/taila.webm",
         "videos/fishcannies.webm",
         "videos/milkies.webm",
-        "videos/vending_01.webm"
+        "videos/vending_01.webm",
+        "videos/3d_porque1.webm"
+      ]
+    },
+    {
+      "id": "motion-graphic",
+      "title": "Motion Graphic",
+      "disciplines": "Motion",
+      "year": "",
+      "role": "",
+      "summary": "Motion graphic experiments and animated posters.",
+      "cover": "videos/Mo_cz0001-0353.webm",
+      "items": [
+        "videos/Mo_cz0001-0353.webm",
+        "videos/Mo_DaWorld_01.webm"
       ]
     },
     {

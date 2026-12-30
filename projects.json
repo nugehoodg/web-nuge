@@ -676,5 +676,26 @@
       "product"
     ],
     "image": "img/Fioly_printed.webp"
+  },
+  {
+    "title": "Porque",
+    "tags": [
+      "3d"
+    ],
+    "video": "videos/3d_porque1.webm"
+  },
+  {
+    "title": "Casiopea",
+    "tags": [
+      "motion"
+    ],
+    "video": "videos/Mo_cz0001-0353.webm"
+  },
+  {
+    "title": "DaWorld",
+    "tags": [
+      "motion"
+    ],
+    "video": "videos/Mo_DaWorld_01.webm"
   }
 ]
