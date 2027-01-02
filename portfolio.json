@@ -2,6 +2,24 @@
   "_note": "Edit freely: order = order on the site and in the PDF. 'summary' is the explanation shown when a project opens. 'year' and 'role' are optional (hidden when empty). Every src must also be listed in projects.json. Run python tools/manifest.py after editing.",
   "projects": [
     {
+      "id": "specialty-coffee",
+      "title": "Specialty Coffee",
+      "disciplines": "Branding · Identity · Social",
+      "year": "",
+      "role": "",
+      "summary": "Brand identity for Kopi², an approachable, contemporary specialty coffee shop for urban professionals and coffee enthusiasts.",
+      "cover": "img/Kopi2_Identity.webp",
+      "items": [
+        "img/Kopi2_Identity.webp",
+        "img/Kopi2_Wordmark.webp",
+        "img/Kopi2_Lettermark.webp",
+        "img/Kopi2_Coffee-Cup.webp",
+        "img/Kopi2_Seasonal.webp",
+        "img/Kopi2_Store-Atmosphere.webp",
+        "img/Kopi2_Educational.webp"
+      ]
+    },
+    {
       "id": "creatist",
       "title": "Creatist",
       "disciplines": "Branding · Web",
@@ -14,6 +32,74 @@
         "img/ct_mobile.png",
         "img/ct_wordmark.png",
         "img/CT_lettermark-transparent.png"
+      ]
+    },
+    {
+      "id": "3d-loops",
+      "title": "3D Loops",
+      "disciplines": "3D · Motion",
+      "year": "",
+      "role": "",
+      "summary": "Looping 3D illustrations and product renders.",
+      "cover": "img/3d_01.gif",
+      "items": [
+        "img/3d_01.gif",
+        "img/redrum.gif",
+        "img/money_01.gif",
+        "img/coffee_02.gif",
+        "img/breadshop.gif",
+        "img/martino.png",
+        "videos/oinko.webm",
+        "videos/taila.webm",
+        "videos/fishcannies.webm",
+        "videos/milkies.webm",
+        "videos/vending_01.webm",
+        "videos/3d_porque1.webm"
+      ]
+    },
+    {
+      "id": "motion-graphic",
+      "title": "Motion Graphic",
+      "disciplines": "Motion",
+      "year": "",
+      "role": "",
+      "summary": "Motion graphic experiments and animated posters.",
+      "cover": "videos/Mo_DaWorld_01.webm",
+      "items": [
+        "videos/Mo_DaWorld_01.webm",
+        "videos/Pulala.webm",
+        "videos/Mo_cz0001-0353.webm"
+      ]
+    },
+    {
+      "id": "coinbase-base",
+      "title": "Coinbase & Base",
+      "disciplines": "Branding · Event",
+      "year": "",
+      "role": "",
+      "summary": "Event and recap graphics for Coinbase and Base.",
+      "cover": "img/base-event.webp",
+      "items": [
+        "img/base-event.webp",
+        "img/coinbase-recap.webp"
+      ]
+    },
+    {
+      "id": "beauty-brand",
+      "title": "Beauty Brand",
+      "disciplines": "Branding · Identity · Social",
+      "year": "",
+      "role": "",
+      "summary": "Brand identity for Fioly, a clean, modern skincare and beauty brand featuring its Bright Life Sunscreen launch and social campaign.",
+      "cover": "img/Fioly_Identity.webp",
+      "items": [
+        "img/Fioly_Identity.webp",
+        "img/Fioly_wordmark.webp",
+        "img/Fioly_lettermark.webp",
+        "img/Fioly_product-lunch.webp",
+        "img/Fioly_ingredients.webp",
+        "img/Fioly_tips.webp",
+        "img/Fioly_printed.webp"
       ]
     },
     {
@@ -52,42 +138,6 @@
       ]
     },
     {
-      "id": "specialty-coffee",
-      "title": "Specialty Coffee",
-      "disciplines": "Branding · Identity · Social",
-      "year": "",
-      "role": "",
-      "summary": "Brand identity for Kopi², an approachable, contemporary specialty coffee shop for urban professionals and coffee enthusiasts.",
-      "cover": "img/Kopi2_Identity.webp",
-      "items": [
-        "img/Kopi2_Identity.webp",
-        "img/Kopi2_Wordmark.webp",
-        "img/Kopi2_Lettermark.webp",
-        "img/Kopi2_Coffee-Cup.webp",
-        "img/Kopi2_Seasonal.webp",
-        "img/Kopi2_Store-Atmosphere.webp",
-        "img/Kopi2_Educational.webp"
-      ]
-    },
-    {
-      "id": "beauty-brand",
-      "title": "Beauty Brand",
-      "disciplines": "Branding · Identity · Social",
-      "year": "",
-      "role": "",
-      "summary": "Brand identity for Fioly, a clean, modern skincare and beauty brand featuring its Bright Life Sunscreen launch and social campaign.",
-      "cover": "img/Fioly_Identity.webp",
-      "items": [
-        "img/Fioly_Identity.webp",
-        "img/Fioly_wordmark.webp",
-        "img/Fioly_lettermark.webp",
-        "img/Fioly_product-lunch.webp",
-        "img/Fioly_ingredients.webp",
-        "img/Fioly_tips.webp",
-        "img/Fioly_printed.webp"
-      ]
-    },
-    {
       "id": "smoovee",
       "title": "Smoovee",
       "disciplines": "Branding",
@@ -112,19 +162,6 @@
         "img/koe1.webp",
         "img/koe2.webp",
         "img/koe3.webp"
-      ]
-    },
-    {
-      "id": "coinbase-base",
-      "title": "Coinbase & Base",
-      "disciplines": "Branding · Event",
-      "year": "",
-      "role": "",
-      "summary": "Event and recap graphics for Coinbase and Base.",
-      "cover": "img/base-event.webp",
-      "items": [
-        "img/base-event.webp",
-        "img/coinbase-recap.webp"
       ]
     },
     {
@@ -166,43 +203,6 @@
         "img/design_03.webp",
         "img/design_04.webp",
         "img/design_05.webp"
-      ]
-    },
-    {
-      "id": "3d-loops",
-      "title": "3D Loops",
-      "disciplines": "3D · Motion",
-      "year": "",
-      "role": "",
-      "summary": "Looping 3D illustrations and product renders.",
-      "cover": "img/3d_01.gif",
-      "items": [
-        "img/3d_01.gif",
-        "img/redrum.gif",
-        "img/money_01.gif",
-        "img/coffee_02.gif",
-        "img/breadshop.gif",
-        "img/martino.png",
-        "videos/oinko.webm",
-        "videos/taila.webm",
-        "videos/fishcannies.webm",
-        "videos/milkies.webm",
-        "videos/vending_01.webm",
-        "videos/3d_porque1.webm"
-      ]
-    },
-    {
-      "id": "motion-graphic",
-      "title": "Motion Graphic",
-      "disciplines": "Motion",
-      "year": "",
-      "role": "",
-      "summary": "Motion graphic experiments and animated posters.",
-      "cover": "videos/Mo_DaWorld_01.webm",
-      "items": [
-        "videos/Mo_DaWorld_01.webm",
-        "videos/Pulala.webm",
-        "videos/Mo_cz0001-0353.webm"
       ]
     },
     {
